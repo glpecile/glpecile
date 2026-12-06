@@ -14,20 +14,20 @@ Frontend engineer focused on design systems and high-craft product UI.
 <table>
 <tr>
 <td width="25%" valign="top">
-<a href="https://glpecile.xyz/blog/hachikuji"><img src="./assets/article-1.png" width="200" alt="hachikuji: yet another shell completion popup — article preview"></a>
+<a href="https://glpecile.xyz/blog/shinobu"><img src="./assets/article-1.png" width="200" alt="the logger, the sheet, its detent &amp; the rubber band — article preview"></a>
+<p><strong><a href="https://glpecile.xyz/blog/shinobu">the logger, the sheet, its detent &amp; the rubber band</a></strong><br><samp>05 Dec 2026</samp></p>
+</td>
+<td width="25%" valign="top">
+<a href="https://glpecile.xyz/blog/hachikuji"><img src="./assets/article-2.png" width="200" alt="hachikuji: yet another shell completion popup — article preview"></a>
 <p><strong><a href="https://glpecile.xyz/blog/hachikuji">hachikuji: yet another shell completion popup</a></strong><br><samp>27 Nov 2026</samp></p>
 </td>
 <td width="25%" valign="top">
-<a href="https://glpecile.xyz/blog/serverless-telegram-bot"><img src="./assets/article-2.png" width="200" alt="building serverless telegram notification bots — article preview"></a>
+<a href="https://glpecile.xyz/blog/serverless-telegram-bot"><img src="./assets/article-3.png" width="200" alt="building serverless telegram notification bots — article preview"></a>
 <p><strong><a href="https://glpecile.xyz/blog/serverless-telegram-bot">building serverless telegram notification bots</a></strong><br><samp>18 Jul 2026</samp></p>
 </td>
 <td width="25%" valign="top">
-<a href="https://glpecile.xyz/blog/on-working-with-maps"><img src="./assets/article-3.png" width="200" alt="on working with maps — article preview"></a>
+<a href="https://glpecile.xyz/blog/on-working-with-maps"><img src="./assets/article-4.png" width="200" alt="on working with maps — article preview"></a>
 <p><strong><a href="https://glpecile.xyz/blog/on-working-with-maps">on working with maps</a></strong><br><samp>13 Jul 2026</samp></p>
-</td>
-<td width="25%" valign="top">
-<a href="https://glpecile.xyz/blog/srt-cli"><img src="./assets/article-4.png" width="200" alt="srt-cli: from one-off script to subtitle workflow — article preview"></a>
-<p><strong><a href="https://glpecile.xyz/blog/srt-cli">srt-cli: from one-off script to subtitle workflow</a></strong><br><samp>18 May 2026</samp></p>
 </td>
 </tr>
 </table>
@@ -39,7 +39,7 @@ Frontend engineer focused on design systems and high-craft product UI.
   <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/github-dark-static.svg">
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/github-light-static.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/github-dark.svg">
-  <img src="./assets/github-light.svg" width="900" alt="GitHub activity: 3,433 contributions, 272 active days, 37 public repositories, 64 followers. Weekly contribution skyline from 2025-11-30 to 2026-12-05.">
+  <img src="./assets/github-light.svg" width="900" alt="GitHub activity: 3,481 contributions, 267 active days, 37 public repositories, 64 followers. Weekly contribution skyline from 2025-12-07 to 2026-12-06.">
 </picture>
 </a>
 
@@ -48,20 +48,20 @@ Frontend engineer focused on design systems and high-craft product UI.
 <table>
 <tr>
 <td width="25%" align="center" valign="top">
-<a href="https://letterboxd.com/glp/film/the-further-mis-adventures-of-cliff-booth/"><img src="https://a.ltrbxd.com/resized/film-poster/1/3/3/4/3/3/9/1334339-the-further-mis-adventures-of-cliff-booth-0-600-0-900-crop.jpg?v=60142816e0" width="120" height="180" alt="The Further Mis-Adventures of Cliff Booth (2026) poster" loading="lazy"></a>
-<p><strong><a href="https://letterboxd.com/glp/film/the-further-mis-adventures-of-cliff-booth/">The Further Mis-Adventures of Cliff Booth</a></strong><br><samp>2026 · 27 Nov 2026</samp></p>
+<a href="https://letterboxd.com/glp/film/nitrous-engineered-on-the-road/"><img src="https://a.ltrbxd.com/resized/film-poster/1/6/9/1/3/5/5/1691355-nitrous-0-600-0-900-crop.jpg?v=c405aa3210" width="120" height="180" alt="NITROUS - Engineered On The Road (2026) poster" loading="lazy"></a>
+<p><strong><a href="https://letterboxd.com/glp/film/nitrous-engineered-on-the-road/">NITROUS - Engineered On The Road</a></strong><br><samp>2026 · 05 Dec 2026</samp></p>
 </td>
 <td width="25%" align="center" valign="top">
-<a href="https://letterboxd.com/glp/film/fjord-2026/"><img src="https://a.ltrbxd.com/resized/film-poster/1/2/8/5/1/6/8/1285168-fjord-2026-0-600-0-900-crop.jpg?v=12a10d5226" width="120" height="180" alt="Fjord (2026) poster" loading="lazy"></a>
-<p><strong><a href="https://letterboxd.com/glp/film/fjord-2026/">Fjord</a></strong><br><samp>2026 · 26 Nov 2026</samp></p>
+<a href="https://letterboxd.com/glp/film/krypto-saves-the-day-tales-of-puppy-past/"><img src="https://a.ltrbxd.com/resized/film-poster/1/6/7/2/4/2/9/1672429-krypto-saves-the-day-tales-of-puppy-past-0-600-0-900-crop.jpg?v=7ae51092f0" width="120" height="180" alt="Krypto Saves the Day!: Tales of Puppy Past (2026) poster" loading="lazy"></a>
+<p><strong><a href="https://letterboxd.com/glp/film/krypto-saves-the-day-tales-of-puppy-past/">Krypto Saves the Day!: Tales of Puppy Past</a></strong><br><samp>2026 · 04 Dec 2026</samp></p>
 </td>
 <td width="25%" align="center" valign="top">
-<a href="https://letterboxd.com/glp/film/grant-morrison-talking-with-gods/2/"><img src="https://a.ltrbxd.com/resized/film-poster/1/0/8/0/6/10806-grant-morrison-talking-with-gods-0-600-0-900-crop.jpg?v=5c5da86d40" width="120" height="180" alt="Grant Morrison: Talking with Gods (2010) poster" loading="lazy"></a>
-<p><strong><a href="https://letterboxd.com/glp/film/grant-morrison-talking-with-gods/2/">Grant Morrison: Talking with Gods</a></strong><br><samp>2010 · 25 Nov 2026</samp></p>
+<a href="https://letterboxd.com/glp/film/father-mother-sister-brother/"><img src="https://a.ltrbxd.com/resized/film-poster/1/0/4/5/3/3/8/1045338-father-mother-sister-brother-0-600-0-900-crop.jpg?v=37e9e87d41" width="120" height="180" alt="Father Mother Sister Brother (2025) poster" loading="lazy"></a>
+<p><strong><a href="https://letterboxd.com/glp/film/father-mother-sister-brother/">Father Mother Sister Brother</a></strong><br><samp>2025 · 04 Dec 2026</samp></p>
 </td>
 <td width="25%" align="center" valign="top">
-<a href="https://letterboxd.com/glp/film/happy-accidents/"><img src="https://a.ltrbxd.com/resized/film-poster/3/8/0/0/9/38009-happy-accidents-0-600-0-900-crop.jpg?v=8c810b393e" width="120" height="180" alt="Happy Accidents (2000) poster" loading="lazy"></a>
-<p><strong><a href="https://letterboxd.com/glp/film/happy-accidents/">Happy Accidents</a></strong><br><samp>2000 · 22 Nov 2026</samp></p>
+<a href="https://letterboxd.com/glp/film/blade-runner-2099/"><img src="https://a.ltrbxd.com/resized/film-poster/1/6/6/3/1/2/5/1663125-blade-runner-2099-0-600-0-900-crop.jpg?v=b3a3a9a088" width="120" height="180" alt="Blade Runner 2099 (2026) poster" loading="lazy"></a>
+<p><strong><a href="https://letterboxd.com/glp/film/blade-runner-2099/">Blade Runner 2099</a></strong><br><samp>2026 · 04 Dec 2026</samp></p>
 </td>
 </tr>
 </table>
