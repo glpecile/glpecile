@@ -39,7 +39,7 @@ Frontend engineer focused on design systems and high-craft product UI.
   <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/github-dark-static.svg">
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/github-light-static.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/github-dark.svg">
-  <img src="./assets/github-light.svg" width="900" alt="GitHub activity: 3,481 contributions, 267 active days, 37 public repositories, 64 followers. Weekly contribution skyline from 2025-12-07 to 2026-12-06.">
+  <img src="./assets/github-light.svg" width="900" alt="GitHub activity: 3,555 contributions, 268 active days, 37 public repositories, 64 followers. Weekly contribution skyline from 2025-12-07 to 2026-12-07.">
 </picture>
 </a>
 
@@ -48,20 +48,20 @@ Frontend engineer focused on design systems and high-craft product UI.
 <table>
 <tr>
 <td width="25%" align="center" valign="top">
+<a href="https://letterboxd.com/glp/film/minotaur-2026/"><img src="https://a.ltrbxd.com/resized/film-poster/7/6/3/3/3/9/763339-minotaur-2026-0-600-0-900-crop.jpg?v=e55e5e7945" width="120" height="180" alt="Minotaur (2026) poster" loading="lazy"></a>
+<p><strong><a href="https://letterboxd.com/glp/film/minotaur-2026/">Minotaur</a></strong><br><samp>2026 · 06 Dec 2026</samp></p>
+</td>
+<td width="25%" align="center" valign="top">
+<a href="https://letterboxd.com/glp/film/close-up/"><img src="https://a.ltrbxd.com/resized/sm/upload/t8/k4/3s/ts/xrgd24H2WnZVeiWDnnJxHkC7UVY-0-600-0-900-crop.jpg?v=8ef4459add" width="120" height="180" alt="Close-Up (1990) poster" loading="lazy"></a>
+<p><strong><a href="https://letterboxd.com/glp/film/close-up/">Close-Up</a></strong><br><samp>1990 · 06 Dec 2026</samp></p>
+</td>
+<td width="25%" align="center" valign="top">
 <a href="https://letterboxd.com/glp/film/nitrous-engineered-on-the-road/"><img src="https://a.ltrbxd.com/resized/film-poster/1/6/9/1/3/5/5/1691355-nitrous-0-600-0-900-crop.jpg?v=c405aa3210" width="120" height="180" alt="NITROUS - Engineered On The Road (2026) poster" loading="lazy"></a>
 <p><strong><a href="https://letterboxd.com/glp/film/nitrous-engineered-on-the-road/">NITROUS - Engineered On The Road</a></strong><br><samp>2026 · 05 Dec 2026</samp></p>
 </td>
 <td width="25%" align="center" valign="top">
 <a href="https://letterboxd.com/glp/film/krypto-saves-the-day-tales-of-puppy-past/"><img src="https://a.ltrbxd.com/resized/film-poster/1/6/7/2/4/2/9/1672429-krypto-saves-the-day-tales-of-puppy-past-0-600-0-900-crop.jpg?v=7ae51092f0" width="120" height="180" alt="Krypto Saves the Day!: Tales of Puppy Past (2026) poster" loading="lazy"></a>
 <p><strong><a href="https://letterboxd.com/glp/film/krypto-saves-the-day-tales-of-puppy-past/">Krypto Saves the Day!: Tales of Puppy Past</a></strong><br><samp>2026 · 04 Dec 2026</samp></p>
-</td>
-<td width="25%" align="center" valign="top">
-<a href="https://letterboxd.com/glp/film/father-mother-sister-brother/"><img src="https://a.ltrbxd.com/resized/film-poster/1/0/4/5/3/3/8/1045338-father-mother-sister-brother-0-600-0-900-crop.jpg?v=37e9e87d41" width="120" height="180" alt="Father Mother Sister Brother (2025) poster" loading="lazy"></a>
-<p><strong><a href="https://letterboxd.com/glp/film/father-mother-sister-brother/">Father Mother Sister Brother</a></strong><br><samp>2025 · 04 Dec 2026</samp></p>
-</td>
-<td width="25%" align="center" valign="top">
-<a href="https://letterboxd.com/glp/film/blade-runner-2099/"><img src="https://a.ltrbxd.com/resized/film-poster/1/6/6/3/1/2/5/1663125-blade-runner-2099-0-600-0-900-crop.jpg?v=b3a3a9a088" width="120" height="180" alt="Blade Runner 2099 (2026) poster" loading="lazy"></a>
-<p><strong><a href="https://letterboxd.com/glp/film/blade-runner-2099/">Blade Runner 2099</a></strong><br><samp>2026 · 04 Dec 2026</samp></p>
 </td>
 </tr>
 </table>
