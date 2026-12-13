@@ -39,7 +39,7 @@ Frontend engineer focused on design systems and high-craft product UI.
   <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/github-dark-static.svg">
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/github-light-static.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/github-dark.svg">
-  <img src="./assets/github-light.svg" width="900" alt="GitHub activity: 3,915 contributions, 273 active days, 39 public repositories, 64 followers. Weekly contribution skyline from 2025-12-07 to 2026-12-12.">
+  <img src="./assets/github-light.svg" width="900" alt="GitHub activity: 3,928 contributions, 269 active days, 39 public repositories, 64 followers. Weekly contribution skyline from 2025-12-14 to 2026-12-13.">
 </picture>
 </a>
 
@@ -48,20 +48,20 @@ Frontend engineer focused on design systems and high-craft product UI.
 <table>
 <tr>
 <td width="25%" align="center" valign="top">
+<a href="https://letterboxd.com/glp/film/the-year-without-a-santa-claus/"><img src="https://a.ltrbxd.com/resized/film-poster/4/3/9/2/2/43922-the-year-without-a-santa-claus-0-600-0-900-crop.jpg?v=7715fb5a76" width="120" height="180" alt="The Year Without a Santa Claus (1974) poster" loading="lazy"></a>
+<p><strong><a href="https://letterboxd.com/glp/film/the-year-without-a-santa-claus/">The Year Without a Santa Claus</a></strong><br><samp>1974 · 12 Dec 2026</samp></p>
+</td>
+<td width="25%" align="center" valign="top">
+<a href="https://letterboxd.com/glp/film/klara-and-the-sun/"><img src="https://a.ltrbxd.com/resized/film-poster/7/7/2/2/4/2/772242-klara-and-the-sun-0-600-0-900-crop.jpg?v=96606d0ee5" width="120" height="180" alt="Klara and the Sun (2026) poster" loading="lazy"></a>
+<p><strong><a href="https://letterboxd.com/glp/film/klara-and-the-sun/">Klara and the Sun</a></strong><br><samp>2026 · 12 Dec 2026</samp></p>
+</td>
+<td width="25%" align="center" valign="top">
+<a href="https://letterboxd.com/glp/film/how-to-rob-a-bank-2026/"><img src="https://a.ltrbxd.com/resized/film-poster/1/3/1/5/2/9/3/1315293-how-to-rob-a-bank-2026-0-600-0-900-crop.jpg?v=0a5382a9dc" width="120" height="180" alt="How to Rob a Bank (2026) poster" loading="lazy"></a>
+<p><strong><a href="https://letterboxd.com/glp/film/how-to-rob-a-bank-2026/">How to Rob a Bank</a></strong><br><samp>2026 · 09 Dec 2026</samp></p>
+</td>
+<td width="25%" align="center" valign="top">
 <a href="https://letterboxd.com/glp/film/minotaur-2026/"><img src="https://a.ltrbxd.com/resized/film-poster/7/6/3/3/3/9/763339-minotaur-2026-0-600-0-900-crop.jpg?v=e55e5e7945" width="120" height="180" alt="Minotaur (2026) poster" loading="lazy"></a>
 <p><strong><a href="https://letterboxd.com/glp/film/minotaur-2026/">Minotaur</a></strong><br><samp>2026 · 06 Dec 2026</samp></p>
-</td>
-<td width="25%" align="center" valign="top">
-<a href="https://letterboxd.com/glp/film/close-up/"><img src="https://a.ltrbxd.com/resized/sm/upload/t8/k4/3s/ts/xrgd24H2WnZVeiWDnnJxHkC7UVY-0-600-0-900-crop.jpg?v=8ef4459add" width="120" height="180" alt="Close-Up (1990) poster" loading="lazy"></a>
-<p><strong><a href="https://letterboxd.com/glp/film/close-up/">Close-Up</a></strong><br><samp>1990 · 06 Dec 2026</samp></p>
-</td>
-<td width="25%" align="center" valign="top">
-<a href="https://letterboxd.com/glp/film/nitrous-engineered-on-the-road/"><img src="https://a.ltrbxd.com/resized/film-poster/1/6/9/1/3/5/5/1691355-nitrous-0-600-0-900-crop.jpg?v=c405aa3210" width="120" height="180" alt="NITROUS - Engineered On The Road (2026) poster" loading="lazy"></a>
-<p><strong><a href="https://letterboxd.com/glp/film/nitrous-engineered-on-the-road/">NITROUS - Engineered On The Road</a></strong><br><samp>2026 · 05 Dec 2026</samp></p>
-</td>
-<td width="25%" align="center" valign="top">
-<a href="https://letterboxd.com/glp/film/krypto-saves-the-day-tales-of-puppy-past/"><img src="https://a.ltrbxd.com/resized/film-poster/1/6/7/2/4/2/9/1672429-krypto-saves-the-day-tales-of-puppy-past-0-600-0-900-crop.jpg?v=7ae51092f0" width="120" height="180" alt="Krypto Saves the Day!: Tales of Puppy Past (2026) poster" loading="lazy"></a>
-<p><strong><a href="https://letterboxd.com/glp/film/krypto-saves-the-day-tales-of-puppy-past/">Krypto Saves the Day!: Tales of Puppy Past</a></strong><br><samp>2026 · 04 Dec 2026</samp></p>
 </td>
 </tr>
 </table>
