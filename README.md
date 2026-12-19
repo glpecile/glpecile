@@ -39,7 +39,7 @@ Frontend engineer focused on design systems and high-craft product UI.
   <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/github-dark-static.svg">
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/github-light-static.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/github-dark.svg">
-  <img src="./assets/github-light.svg" width="900" alt="GitHub activity: 4,163 contributions, 273 active days, 40 public repositories, 63 followers. Weekly contribution skyline from 2025-12-14 to 2026-12-18.">
+  <img src="./assets/github-light.svg" width="900" alt="GitHub activity: 4,179 contributions, 274 active days, 40 public repositories, 63 followers. Weekly contribution skyline from 2025-12-14 to 2026-12-19.">
 </picture>
 </a>
 
