@@ -39,7 +39,7 @@ Frontend engineer focused on design systems and high-craft product UI.
   <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/github-dark-static.svg">
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/github-light-static.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/github-dark.svg">
-  <img src="./assets/github-light.svg" width="900" alt="GitHub activity: 4,194 contributions, 270 active days, 40 public repositories, 63 followers. Weekly contribution skyline from 2025-12-21 to 2026-12-20.">
+  <img src="./assets/github-light.svg" width="900" alt="GitHub activity: 4,220 contributions, 272 active days, 40 public repositories, 63 followers. Weekly contribution skyline from 2025-12-21 to 2026-12-21.">
 </picture>
 </a>
 
@@ -48,20 +48,20 @@ Frontend engineer focused on design systems and high-craft product UI.
 <table>
 <tr>
 <td width="25%" align="center" valign="top">
-<a href="https://letterboxd.com/glp/film/the-year-without-a-santa-claus/"><img src="https://a.ltrbxd.com/resized/film-poster/4/3/9/2/2/43922-the-year-without-a-santa-claus-0-600-0-900-crop.jpg?v=7715fb5a76" width="120" height="180" alt="The Year Without a Santa Claus (1974) poster" loading="lazy"></a>
-<p><strong><a href="https://letterboxd.com/glp/film/the-year-without-a-santa-claus/">The Year Without a Santa Claus</a></strong><br><samp>1974 · 12 Dec 2026</samp></p>
+<a href="https://letterboxd.com/glp/film/paper-tiger-2026/"><img src="https://a.ltrbxd.com/resized/film-poster/1/2/6/7/0/5/0/1267050-paper-tiger-2026-0-600-0-900-crop.jpg?v=f384179489" width="120" height="180" alt="Paper Tiger (2026) poster" loading="lazy"></a>
+<p><strong><a href="https://letterboxd.com/glp/film/paper-tiger-2026/">Paper Tiger</a></strong><br><samp>2026 · 20 Dec 2026</samp></p>
 </td>
 <td width="25%" align="center" valign="top">
-<a href="https://letterboxd.com/glp/film/klara-and-the-sun/"><img src="https://a.ltrbxd.com/resized/film-poster/7/7/2/2/4/2/772242-klara-and-the-sun-0-600-0-900-crop.jpg?v=96606d0ee5" width="120" height="180" alt="Klara and the Sun (2026) poster" loading="lazy"></a>
-<p><strong><a href="https://letterboxd.com/glp/film/klara-and-the-sun/">Klara and the Sun</a></strong><br><samp>2026 · 12 Dec 2026</samp></p>
+<a href="https://letterboxd.com/glp/film/dune-part-three/"><img src="https://a.ltrbxd.com/resized/film-poster/1/0/5/7/4/6/1/1057461-dune-part-three-0-600-0-900-crop.jpg?v=f577c5b9e7" width="120" height="180" alt="Dune: Part Three (2026) poster" loading="lazy"></a>
+<p><strong><a href="https://letterboxd.com/glp/film/dune-part-three/">Dune: Part Three</a></strong><br><samp>2026 · 18 Dec 2026</samp></p>
 </td>
 <td width="25%" align="center" valign="top">
-<a href="https://letterboxd.com/glp/film/how-to-rob-a-bank-2026/"><img src="https://a.ltrbxd.com/resized/film-poster/1/3/1/5/2/9/3/1315293-how-to-rob-a-bank-2026-0-600-0-900-crop.jpg?v=0a5382a9dc" width="120" height="180" alt="How to Rob a Bank (2026) poster" loading="lazy"></a>
-<p><strong><a href="https://letterboxd.com/glp/film/how-to-rob-a-bank-2026/">How to Rob a Bank</a></strong><br><samp>2026 · 09 Dec 2026</samp></p>
+<a href="https://letterboxd.com/glp/film/batman-knightfall-part-2-knightquest/"><img src="https://a.ltrbxd.com/resized/film-poster/1/2/7/4/7/5/4/1274754-batman-knightfall-part-2-knightquest-0-600-0-900-crop.jpg?v=8d4d220b1f" width="120" height="180" alt="Batman: Knightfall Part 2: Knightquest (2026) poster" loading="lazy"></a>
+<p><strong><a href="https://letterboxd.com/glp/film/batman-knightfall-part-2-knightquest/">Batman: Knightfall Part 2: Knightquest</a></strong><br><samp>2026 · 14 Dec 2026</samp></p>
 </td>
 <td width="25%" align="center" valign="top">
-<a href="https://letterboxd.com/glp/film/minotaur-2026/"><img src="https://a.ltrbxd.com/resized/film-poster/7/6/3/3/3/9/763339-minotaur-2026-0-600-0-900-crop.jpg?v=e55e5e7945" width="120" height="180" alt="Minotaur (2026) poster" loading="lazy"></a>
-<p><strong><a href="https://letterboxd.com/glp/film/minotaur-2026/">Minotaur</a></strong><br><samp>2026 · 06 Dec 2026</samp></p>
+<a href="https://letterboxd.com/glp/film/a-christmas-carol-1999/"><img src="https://a.ltrbxd.com/resized/film-poster/4/1/4/1/9/41419-a-christmas-carol-0-600-0-900-crop.jpg?v=e42188eaf1" width="120" height="180" alt="A Christmas Carol (1999) poster" loading="lazy"></a>
+<p><strong><a href="https://letterboxd.com/glp/film/a-christmas-carol-1999/">A Christmas Carol</a></strong><br><samp>1999 · 14 Dec 2026</samp></p>
 </td>
 </tr>
 </table>
