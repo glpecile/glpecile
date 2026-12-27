@@ -39,7 +39,7 @@ Frontend engineer focused on design systems and high-craft product UI.
   <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/github-dark-static.svg">
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/github-light-static.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/github-dark.svg">
-  <img src="./assets/github-light.svg" width="900" alt="GitHub activity: 4,312 contributions, 277 active days, 42 public repositories, 62 followers. Weekly contribution skyline from 2025-12-21 to 2026-12-26.">
+  <img src="./assets/github-light.svg" width="900" alt="GitHub activity: 4,386 contributions, 275 active days, 42 public repositories, 62 followers. Weekly contribution skyline from 2025-12-28 to 2026-12-27.">
 </picture>
 </a>
 
@@ -47,6 +47,10 @@ Frontend engineer focused on design systems and high-craft product UI.
 
 <table>
 <tr>
+<td width="25%" align="center" valign="top">
+<a href="https://letterboxd.com/glp/film/snoopy-presents-12-days-of-snoopy/"><img src="https://a.ltrbxd.com/resized/film-poster/1/6/4/1/8/0/5/1641805-snoopy-presents-12-days-of-snoopy-0-600-0-900-crop.jpg?v=e2af7ed422" width="120" height="180" alt="Snoopy Presents: 12 Days of Snoopy (2026) poster" loading="lazy"></a>
+<p><strong><a href="https://letterboxd.com/glp/film/snoopy-presents-12-days-of-snoopy/">Snoopy Presents: 12 Days of Snoopy</a></strong><br><samp>2026 · 25 Dec 2026</samp></p>
+</td>
 <td width="25%" align="center" valign="top">
 <a href="https://letterboxd.com/glp/film/paper-tiger-2026/"><img src="https://a.ltrbxd.com/resized/film-poster/1/2/6/7/0/5/0/1267050-paper-tiger-2026-0-600-0-900-crop.jpg?v=f384179489" width="120" height="180" alt="Paper Tiger (2026) poster" loading="lazy"></a>
 <p><strong><a href="https://letterboxd.com/glp/film/paper-tiger-2026/">Paper Tiger</a></strong><br><samp>2026 · 20 Dec 2026</samp></p>
@@ -58,10 +62,6 @@ Frontend engineer focused on design systems and high-craft product UI.
 <td width="25%" align="center" valign="top">
 <a href="https://letterboxd.com/glp/film/batman-knightfall-part-2-knightquest/"><img src="https://a.ltrbxd.com/resized/film-poster/1/2/7/4/7/5/4/1274754-batman-knightfall-part-2-knightquest-0-600-0-900-crop.jpg?v=8d4d220b1f" width="120" height="180" alt="Batman: Knightfall Part 2: Knightquest (2026) poster" loading="lazy"></a>
 <p><strong><a href="https://letterboxd.com/glp/film/batman-knightfall-part-2-knightquest/">Batman: Knightfall Part 2: Knightquest</a></strong><br><samp>2026 · 14 Dec 2026</samp></p>
-</td>
-<td width="25%" align="center" valign="top">
-<a href="https://letterboxd.com/glp/film/a-christmas-carol-1999/"><img src="https://a.ltrbxd.com/resized/film-poster/4/1/4/1/9/41419-a-christmas-carol-0-600-0-900-crop.jpg?v=e42188eaf1" width="120" height="180" alt="A Christmas Carol (1999) poster" loading="lazy"></a>
-<p><strong><a href="https://letterboxd.com/glp/film/a-christmas-carol-1999/">A Christmas Carol</a></strong><br><samp>1999 · 14 Dec 2026</samp></p>
 </td>
 </tr>
 </table>
